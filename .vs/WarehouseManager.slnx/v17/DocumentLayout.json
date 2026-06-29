@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|c:\\users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\desktop\\\u043B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0434\u043C\u0438\u0442\u0440\u0438\u0439\\\u043F\u043F_01.01\\warehousemanager\\warehousemanagerapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|solutionrelative:warehousemanagerapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|c:\\users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\desktop\\\u043B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0434\u043C\u0438\u0442\u0440\u0438\u0439\\\u043F\u043F_01.01\\warehousemanager\\warehousemanagerapp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|solutionrelative:warehousemanagerapp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|c:\\users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\desktop\\\u043B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0434\u043C\u0438\u0442\u0440\u0438\u0439\\\u043F\u043F_01.01\\warehousemanager\\warehousemanagerapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|solutionrelative:warehousemanagerapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05605D06-E464-7C38-F77B-1030DFD72E10}|WarehouseManagerLogic\\WarehouseManagerLogic.csproj|c:\\users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\desktop\\\u043B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0434\u043C\u0438\u0442\u0440\u0438\u0439\\\u043F\u043F_01.01\\warehousemanager\\warehousemanagerlogic\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05605D06-E464-7C38-F77B-1030DFD72E10}|WarehouseManagerLogic\\WarehouseManagerLogic.csproj|solutionrelative:warehousemanagerlogic\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05605D06-E464-7C38-F77B-1030DFD72E10}|WarehouseManagerLogic\\WarehouseManagerLogic.csproj|c:\\users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\desktop\\\u043B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0434\u043C\u0438\u0442\u0440\u0438\u0439\\\u043F\u043F_01.01\\warehousemanager\\warehousemanagerlogic\\entities\\productmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05605D06-E464-7C38-F77B-1030DFD72E10}|WarehouseManagerLogic\\WarehouseManagerLogic.csproj|solutionrelative:warehousemanagerlogic\\entities\\productmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05605D06-E464-7C38-F77B-1030DFD72E10}|WarehouseManagerLogic\\WarehouseManagerLogic.csproj|c:\\users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\desktop\\\u043B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0434\u043C\u0438\u0442\u0440\u0438\u0439\\\u043F\u043F_01.01\\warehousemanager\\warehousemanagerlogic\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05605D06-E464-7C38-F77B-1030DFD72E10}|WarehouseManagerLogic\\WarehouseManagerLogic.csproj|solutionrelative:warehousemanagerlogic\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05605D06-E464-7C38-F77B-1030DFD72E10}|WarehouseManagerLogic\\WarehouseManagerLogic.csproj|c:\\users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\desktop\\\u043B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0434\u043C\u0438\u0442\u0440\u0438\u0439\\\u043F\u043F_01.01\\warehousemanager\\warehousemanagerlogic\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05605D06-E464-7C38-F77B-1030DFD72E10}|WarehouseManagerLogic\\WarehouseManagerLogic.csproj|solutionrelative:warehousemanagerlogic\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|c:\\users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\desktop\\\u043B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0434\u043C\u0438\u0442\u0440\u0438\u0439\\\u043F\u043F_01.01\\warehousemanager\\warehousemanagerapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|solutionrelative:warehousemanagerapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05605D06-E464-7C38-F77B-1030DFD72E10}|WarehouseManagerLogic\\WarehouseManagerLogic.csproj|c:\\users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\desktop\\\u043B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0434\u043C\u0438\u0442\u0440\u0438\u0439\\\u043F\u043F_01.01\\warehousemanager\\warehousemanagerlogic\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05605D06-E464-7C38-F77B-1030DFD72E10}|WarehouseManagerLogic\\WarehouseManagerLogic.csproj|solutionrelative:warehousemanagerlogic\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\WarehouseManagerApp\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "WarehouseManagerApp\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\WarehouseManagerApp\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "WarehouseManagerApp\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T11:24:33.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\WarehouseManagerApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseManagerApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\WarehouseManagerApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WarehouseManagerApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T11:05:36.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\WarehouseManagerApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WarehouseManagerApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\WarehouseManagerApp\\MainWindow.xaml",
+              "RelativeToolTip": "WarehouseManagerApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-22T11:23:54.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\WarehouseManagerLogic\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WarehouseManagerLogic\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\WarehouseManagerLogic\\AppDbContext.cs",
+              "RelativeToolTip": "WarehouseManagerLogic\\AppDbContext.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAuwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T10:53:34.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\WarehouseManagerLogic\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "WarehouseManagerLogic\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\WarehouseManagerLogic\\Entities\\Category.cs",
+              "RelativeToolTip": "WarehouseManagerLogic\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T11:26:09.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductMovement.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\WarehouseManagerLogic\\Entities\\ProductMovement.cs",
+              "RelativeDocumentMoniker": "WarehouseManagerLogic\\Entities\\ProductMovement.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\WarehouseManagerLogic\\Entities\\ProductMovement.cs",
+              "RelativeToolTip": "WarehouseManagerLogic\\Entities\\ProductMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T11:27:20.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\WarehouseManagerLogic\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "WarehouseManagerLogic\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\WarehouseManagerLogic\\Entities\\Product.cs",
+              "RelativeToolTip": "WarehouseManagerLogic\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T11:26:21.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\WarehouseManagerApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseManagerApp\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\WarehouseManagerApp\\App.xaml.cs",
+              "RelativeToolTip": "WarehouseManagerApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T11:07:25.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InventoryManager.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\WarehouseManagerLogic\\InventoryManager.cs",
+              "RelativeDocumentMoniker": "WarehouseManagerLogic\\InventoryManager.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0443\u0434\u0435\u043D\u0442\\Desktop\\\u041B\u0435\u0432\u0447\u0435\u043D\u043A\u043E_\u0414\u043C\u0438\u0442\u0440\u0438\u0439\\\u041F\u041F_01.01\\WarehouseManager\\WarehouseManagerLogic\\InventoryManager.cs",
+              "RelativeToolTip": "WarehouseManagerLogic\\InventoryManager.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwC4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T11:03:57.74Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

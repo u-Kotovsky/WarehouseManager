@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Warehouse.Business/Warehouse.Business.csproj" Id="cf18c09a-bc16-4def-84e0-f61770d87038" />
+  <Project Path="Warehouse.Data/Warehouse.Data.csproj" Id="336316c9-e267-460e-a9dd-373f5a51a84a" />
+  <Project Path="Warehouse.Domain/Warehouse.Domain.csproj" Id="dbeb65b7-5d5c-457f-ba6a-4087872f5cb8" />
+  <Project Path="Warehouse.Tests/Warehouse.Tests.csproj" Id="3336cb88-a360-42bd-962d-ea1ca884f269" />
+  <Project Path="WarehouseManagerApp/WarehouseManagerApp.csproj" />
+</Solution>

@@ -1,0 +1,388 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehousemanagerapp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|solutionrelative:warehousemanagerapp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehousemanagerapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|solutionrelative:warehousemanagerapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3336CB88-A360-42BD-962D-EA1CA884F269}|Warehouse.Tests\\Warehouse.Tests.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.tests\\inventorymanagertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3336CB88-A360-42BD-962D-EA1CA884F269}|Warehouse.Tests\\Warehouse.Tests.csproj|solutionrelative:warehouse.tests\\inventorymanagertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF18C09A-BC16-4DEF-84E0-F61770D87038}|Warehouse.Business\\Warehouse.Business.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.business\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF18C09A-BC16-4DEF-84E0-F61770D87038}|Warehouse.Business\\Warehouse.Business.csproj|solutionrelative:warehouse.business\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF18C09A-BC16-4DEF-84E0-F61770D87038}|Warehouse.Business\\Warehouse.Business.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.business\\autoorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF18C09A-BC16-4DEF-84E0-F61770D87038}|Warehouse.Business\\Warehouse.Business.csproj|solutionrelative:warehouse.business\\autoorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336316C9-E267-460E-A9DD-373F5A51A84A}|Warehouse.Data\\Warehouse.Data.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336316C9-E267-460E-A9DD-373F5A51A84A}|Warehouse.Data\\Warehouse.Data.csproj|solutionrelative:warehouse.data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehousemanagerapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|solutionrelative:warehousemanagerapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336316C9-E267-460E-A9DD-373F5A51A84A}|Warehouse.Data\\Warehouse.Data.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336316C9-E267-460E-A9DD-373F5A51A84A}|Warehouse.Data\\Warehouse.Data.csproj|solutionrelative:warehouse.data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF18C09A-BC16-4DEF-84E0-F61770D87038}|Warehouse.Business\\Warehouse.Business.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.business\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF18C09A-BC16-4DEF-84E0-F61770D87038}|Warehouse.Business\\Warehouse.Business.csproj|solutionrelative:warehouse.business\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehousemanagerapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|solutionrelative:warehousemanagerapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBEB65B7-5D5C-457F-BA6A-4087872F5CB8}|Warehouse.Domain\\Warehouse.Domain.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.domain\\entities\\warehousecell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBEB65B7-5D5C-457F-BA6A-4087872F5CB8}|Warehouse.Domain\\Warehouse.Domain.csproj|solutionrelative:warehouse.domain\\entities\\warehousecell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBEB65B7-5D5C-457F-BA6A-4087872F5CB8}|Warehouse.Domain\\Warehouse.Domain.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.domain\\entities\\supply.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBEB65B7-5D5C-457F-BA6A-4087872F5CB8}|Warehouse.Domain\\Warehouse.Domain.csproj|solutionrelative:warehouse.domain\\entities\\supply.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBEB65B7-5D5C-457F-BA6A-4087872F5CB8}|Warehouse.Domain\\Warehouse.Domain.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.domain\\entities\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBEB65B7-5D5C-457F-BA6A-4087872F5CB8}|Warehouse.Domain\\Warehouse.Domain.csproj|solutionrelative:warehouse.domain\\entities\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBEB65B7-5D5C-457F-BA6A-4087872F5CB8}|Warehouse.Domain\\Warehouse.Domain.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.domain\\entities\\reorderpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBEB65B7-5D5C-457F-BA6A-4087872F5CB8}|Warehouse.Domain\\Warehouse.Domain.csproj|solutionrelative:warehouse.domain\\entities\\reorderpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBEB65B7-5D5C-457F-BA6A-4087872F5CB8}|Warehouse.Domain\\Warehouse.Domain.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.domain\\entities\\productmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBEB65B7-5D5C-457F-BA6A-4087872F5CB8}|Warehouse.Domain\\Warehouse.Domain.csproj|solutionrelative:warehouse.domain\\entities\\productmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBEB65B7-5D5C-457F-BA6A-4087872F5CB8}|Warehouse.Domain\\Warehouse.Domain.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBEB65B7-5D5C-457F-BA6A-4087872F5CB8}|Warehouse.Domain\\Warehouse.Domain.csproj|solutionrelative:warehouse.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBEB65B7-5D5C-457F-BA6A-4087872F5CB8}|Warehouse.Domain\\Warehouse.Domain.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBEB65B7-5D5C-457F-BA6A-4087872F5CB8}|Warehouse.Domain\\Warehouse.Domain.csproj|solutionrelative:warehouse.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBEB65B7-5D5C-457F-BA6A-4087872F5CB8}|Warehouse.Domain\\Warehouse.Domain.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.domain\\entities\\autoorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBEB65B7-5D5C-457F-BA6A-4087872F5CB8}|Warehouse.Domain\\Warehouse.Domain.csproj|solutionrelative:warehouse.domain\\entities\\autoorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehousemanagerapp\\converters\\booltovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|solutionrelative:warehousemanagerapp\\converters\\booltovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehousemanagerapp\\converters\\criticalcolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|solutionrelative:warehousemanagerapp\\converters\\criticalcolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehousemanagerapp\\converters\\notnullconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|solutionrelative:warehousemanagerapp\\converters\\notnullconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehousemanagerapp\\converters\\stringtovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|solutionrelative:warehousemanagerapp\\converters\\stringtovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 24,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InventoryManagerTests.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Tests\\InventoryManagerTests.cs",
+              "RelativeDocumentMoniker": "Warehouse.Tests\\InventoryManagerTests.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Tests\\InventoryManagerTests.cs",
+              "RelativeToolTip": "Warehouse.Tests\\InventoryManagerTests.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T16:25:47.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DataSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Data\\DataSeeder.cs",
+              "RelativeDocumentMoniker": "Warehouse.Data\\DataSeeder.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Data\\DataSeeder.cs",
+              "RelativeToolTip": "Warehouse.Data\\DataSeeder.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwB4AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T16:07:17.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Warehouse.Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Data\\AppDbContext.cs",
+              "RelativeToolTip": "Warehouse.Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T16:07:09.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Business\\ReportService.cs",
+              "RelativeDocumentMoniker": "Warehouse.Business\\ReportService.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Business\\ReportService.cs",
+              "RelativeToolTip": "Warehouse.Business\\ReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T16:06:48.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InventoryManager.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Business\\InventoryManager.cs",
+              "RelativeDocumentMoniker": "Warehouse.Business\\InventoryManager.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Business\\InventoryManager.cs",
+              "RelativeToolTip": "Warehouse.Business\\InventoryManager.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAASwCkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T16:06:40.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WarehouseCell.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\WarehouseCell.cs",
+              "RelativeDocumentMoniker": "Warehouse.Domain\\Entities\\WarehouseCell.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\WarehouseCell.cs",
+              "RelativeToolTip": "Warehouse.Domain\\Entities\\WarehouseCell.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T16:06:08.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Supply.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\Supply.cs",
+              "RelativeDocumentMoniker": "Warehouse.Domain\\Entities\\Supply.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\Supply.cs",
+              "RelativeToolTip": "Warehouse.Domain\\Entities\\Supply.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T16:06:05.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Sale.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\Sale.cs",
+              "RelativeDocumentMoniker": "Warehouse.Domain\\Entities\\Sale.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\Sale.cs",
+              "RelativeToolTip": "Warehouse.Domain\\Entities\\Sale.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T16:06:01.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReorderPoint.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\ReorderPoint.cs",
+              "RelativeDocumentMoniker": "Warehouse.Domain\\Entities\\ReorderPoint.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\ReorderPoint.cs",
+              "RelativeToolTip": "Warehouse.Domain\\Entities\\ReorderPoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T16:05:59.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductMovement.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\ProductMovement.cs",
+              "RelativeDocumentMoniker": "Warehouse.Domain\\Entities\\ProductMovement.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\ProductMovement.cs",
+              "RelativeToolTip": "Warehouse.Domain\\Entities\\ProductMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T16:05:56.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Warehouse.Domain\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "Warehouse.Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T16:05:53.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "Warehouse.Domain\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\Category.cs",
+              "RelativeToolTip": "Warehouse.Domain\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T16:05:47.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AutoOrder.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\AutoOrder.cs",
+              "RelativeDocumentMoniker": "Warehouse.Domain\\Entities\\AutoOrder.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\AutoOrder.cs",
+              "RelativeToolTip": "Warehouse.Domain\\Entities\\AutoOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T16:05:38.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AutoOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Business\\AutoOrderService.cs",
+              "RelativeDocumentMoniker": "Warehouse.Business\\AutoOrderService.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Business\\AutoOrderService.cs",
+              "RelativeToolTip": "Warehouse.Business\\AutoOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T16:03:52.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CriticalColorConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\Converters\\CriticalColorConverter.cs",
+              "RelativeDocumentMoniker": "WarehouseManagerApp\\Converters\\CriticalColorConverter.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\Converters\\CriticalColorConverter.cs",
+              "RelativeToolTip": "WarehouseManagerApp\\Converters\\CriticalColorConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T15:28:40.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "NotNullConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\Converters\\NotNullConverter.cs",
+              "RelativeDocumentMoniker": "WarehouseManagerApp\\Converters\\NotNullConverter.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\Converters\\NotNullConverter.cs",
+              "RelativeToolTip": "WarehouseManagerApp\\Converters\\NotNullConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T15:28:33.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "StringToVisibilityConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\Converters\\StringToVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "WarehouseManagerApp\\Converters\\StringToVisibilityConverter.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\Converters\\StringToVisibilityConverter.cs",
+              "RelativeToolTip": "WarehouseManagerApp\\Converters\\StringToVisibilityConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T15:28:25.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BoolToVisibilityConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\Converters\\BoolToVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "WarehouseManagerApp\\Converters\\BoolToVisibilityConverter.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\Converters\\BoolToVisibilityConverter.cs",
+              "RelativeToolTip": "WarehouseManagerApp\\Converters\\BoolToVisibilityConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T15:21:18.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseManagerApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WarehouseManagerApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T09:44:52.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WarehouseManagerApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\MainWindow.xaml",
+              "RelativeToolTip": "WarehouseManagerApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-27T09:40:05.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "WarehouseManagerApp\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "WarehouseManagerApp\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAEEDAAAAAAAAAAAawEMDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T09:34:21.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseManagerApp\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\App.xaml.cs",
+              "RelativeToolTip": "WarehouseManagerApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T09:31:53.356Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
