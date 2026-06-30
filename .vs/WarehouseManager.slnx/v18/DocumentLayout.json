@@ -3,6 +3,18 @@
   "WorkspaceRootPath": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{CF18C09A-BC16-4DEF-84E0-F61770D87038}|Warehouse.Business\\Warehouse.Business.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.business\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF18C09A-BC16-4DEF-84E0-F61770D87038}|Warehouse.Business\\Warehouse.Business.csproj|solutionrelative:warehouse.business\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF18C09A-BC16-4DEF-84E0-F61770D87038}|Warehouse.Business\\Warehouse.Business.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.business\\autoorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF18C09A-BC16-4DEF-84E0-F61770D87038}|Warehouse.Business\\Warehouse.Business.csproj|solutionrelative:warehouse.business\\autoorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3336CB88-A360-42BD-962D-EA1CA884F269}|Warehouse.Tests\\Warehouse.Tests.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.tests\\autoorderservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3336CB88-A360-42BD-962D-EA1CA884F269}|Warehouse.Tests\\Warehouse.Tests.csproj|solutionrelative:warehouse.tests\\autoorderservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehousemanagerapp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|solutionrelative:warehousemanagerapp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -19,10 +31,6 @@
       "RelativeMoniker": "D:0:0:{CF18C09A-BC16-4DEF-84E0-F61770D87038}|Warehouse.Business\\Warehouse.Business.csproj|solutionrelative:warehouse.business\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CF18C09A-BC16-4DEF-84E0-F61770D87038}|Warehouse.Business\\Warehouse.Business.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.business\\autoorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CF18C09A-BC16-4DEF-84E0-F61770D87038}|Warehouse.Business\\Warehouse.Business.csproj|solutionrelative:warehouse.business\\autoorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{336316C9-E267-460E-A9DD-373F5A51A84A}|Warehouse.Data\\Warehouse.Data.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{336316C9-E267-460E-A9DD-373F5A51A84A}|Warehouse.Data\\Warehouse.Data.csproj|solutionrelative:warehouse.data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -33,10 +41,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{336316C9-E267-460E-A9DD-373F5A51A84A}|Warehouse.Data\\Warehouse.Data.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{336316C9-E267-460E-A9DD-373F5A51A84A}|Warehouse.Data\\Warehouse.Data.csproj|solutionrelative:warehouse.data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CF18C09A-BC16-4DEF-84E0-F61770D87038}|Warehouse.Business\\Warehouse.Business.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehouse.business\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CF18C09A-BC16-4DEF-84E0-F61770D87038}|Warehouse.Business\\Warehouse.Business.csproj|solutionrelative:warehouse.business\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{83B4BA96-9344-4944-3282-D0D1FD4A2E93}|WarehouseManagerApp\\WarehouseManagerApp.csproj|c:\\users\\kotovsky\\documents\\github\\warehousemanager\\warehousemanagerapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -98,7 +102,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 24,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -119,6 +123,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "AutoOrderServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Tests\\AutoOrderServiceTests.cs",
+              "RelativeDocumentMoniker": "Warehouse.Tests\\AutoOrderServiceTests.cs",
+              "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Tests\\AutoOrderServiceTests.cs",
+              "RelativeToolTip": "Warehouse.Tests\\AutoOrderServiceTests.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAgwDMBAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T15:14:04.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "InventoryManagerTests.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Tests\\InventoryManagerTests.cs",
               "RelativeDocumentMoniker": "Warehouse.Tests\\InventoryManagerTests.cs",
@@ -130,7 +147,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "DataSeeder.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Data\\DataSeeder.cs",
               "RelativeDocumentMoniker": "Warehouse.Data\\DataSeeder.cs",
@@ -142,7 +159,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Warehouse.Data\\AppDbContext.cs",
@@ -154,19 +171,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 0,
               "Title": "ReportService.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Business\\ReportService.cs",
               "RelativeDocumentMoniker": "Warehouse.Business\\ReportService.cs",
               "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Business\\ReportService.cs",
               "RelativeToolTip": "Warehouse.Business\\ReportService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAAJUAAAAAAAAAAAArwLMAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-29T16:06:48.579Z"
+              "WhenOpened": "2026-06-29T16:06:48.579Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "InventoryManager.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Business\\InventoryManager.cs",
               "RelativeDocumentMoniker": "Warehouse.Business\\InventoryManager.cs",
@@ -178,7 +196,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "WarehouseCell.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\WarehouseCell.cs",
               "RelativeDocumentMoniker": "Warehouse.Domain\\Entities\\WarehouseCell.cs",
@@ -190,7 +208,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "Supply.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\Supply.cs",
               "RelativeDocumentMoniker": "Warehouse.Domain\\Entities\\Supply.cs",
@@ -202,7 +220,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "Sale.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\Sale.cs",
               "RelativeDocumentMoniker": "Warehouse.Domain\\Entities\\Sale.cs",
@@ -214,7 +232,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "ReorderPoint.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\ReorderPoint.cs",
               "RelativeDocumentMoniker": "Warehouse.Domain\\Entities\\ReorderPoint.cs",
@@ -226,7 +244,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "ProductMovement.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\ProductMovement.cs",
               "RelativeDocumentMoniker": "Warehouse.Domain\\Entities\\ProductMovement.cs",
@@ -238,7 +256,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "Product.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\Product.cs",
               "RelativeDocumentMoniker": "Warehouse.Domain\\Entities\\Product.cs",
@@ -250,7 +268,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "Category.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\Category.cs",
               "RelativeDocumentMoniker": "Warehouse.Domain\\Entities\\Category.cs",
@@ -262,7 +280,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "AutoOrder.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Domain\\Entities\\AutoOrder.cs",
               "RelativeDocumentMoniker": "Warehouse.Domain\\Entities\\AutoOrder.cs",
@@ -274,19 +292,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "AutoOrderService.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Business\\AutoOrderService.cs",
               "RelativeDocumentMoniker": "Warehouse.Business\\AutoOrderService.cs",
               "ToolTip": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\Warehouse.Business\\AutoOrderService.cs",
               "RelativeToolTip": "Warehouse.Business\\AutoOrderService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAADgAAAAAAAAAAAAIwEgAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-29T16:03:52.194Z"
+              "WhenOpened": "2026-06-29T16:03:52.194Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "CriticalColorConverter.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\Converters\\CriticalColorConverter.cs",
               "RelativeDocumentMoniker": "WarehouseManagerApp\\Converters\\CriticalColorConverter.cs",
@@ -298,7 +317,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "NotNullConverter.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\Converters\\NotNullConverter.cs",
               "RelativeDocumentMoniker": "WarehouseManagerApp\\Converters\\NotNullConverter.cs",
@@ -310,7 +329,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "StringToVisibilityConverter.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\Converters\\StringToVisibilityConverter.cs",
               "RelativeDocumentMoniker": "WarehouseManagerApp\\Converters\\StringToVisibilityConverter.cs",
@@ -322,7 +341,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "BoolToVisibilityConverter.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\Converters\\BoolToVisibilityConverter.cs",
               "RelativeDocumentMoniker": "WarehouseManagerApp\\Converters\\BoolToVisibilityConverter.cs",
@@ -334,7 +353,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "WarehouseManagerApp\\MainWindow.xaml.cs",
@@ -346,7 +365,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\MainWindow.xaml",
               "RelativeDocumentMoniker": "WarehouseManagerApp\\MainWindow.xaml",
@@ -357,7 +376,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "MainViewModel.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\ViewModels\\MainViewModel.cs",
               "RelativeDocumentMoniker": "WarehouseManagerApp\\ViewModels\\MainViewModel.cs",
@@ -365,12 +384,11 @@
               "RelativeToolTip": "WarehouseManagerApp\\ViewModels\\MainViewModel.cs",
               "ViewState": "AgIAAEEDAAAAAAAAAAAawEMDAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-27T09:34:21.426Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-27T09:34:21.426Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "App.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Kotovsky\\Documents\\GitHub\\WarehouseManager\\WarehouseManagerApp\\App.xaml.cs",
               "RelativeDocumentMoniker": "WarehouseManagerApp\\App.xaml.cs",
