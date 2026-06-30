@@ -207,7 +207,80 @@ END
 GO
 
 -- ============================================
--- 7. View: Current Stock by Product and Cell
+-- 7. Reorder Points Table
+-- ============================================
+IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'ReorderPoints')
+BEGIN
+    CREATE TABLE ReorderPoints (
+        Id INT IDENTITY(1,1) PRIMARY KEY,
+        ProductId INT NOT NULL,
+        ThresholdQuantity INT NOT NULL DEFAULT 0,
+        OrderQuantity INT NOT NULL DEFAULT 1,
+        DefaultSupplierId INT NULL,
+        IsActive BIT NOT NULL DEFAULT 1,
+        LastTriggeredAt DATETIME2 NULL,
+        CreatedAt DATETIME2 NOT NULL DEFAULT GETUTCDATE(),
+        
+        CONSTRAINT FK_ReorderPoints_Products FOREIGN KEY (ProductId) 
+            REFERENCES Products(Id) ON DELETE CASCADE,
+        CONSTRAINT CK_ReorderPoints_ThresholdQuantity CHECK (ThresholdQuantity >= 0),
+        CONSTRAINT CK_ReorderPoints_OrderQuantity CHECK (OrderQuantity > 0)
+    );
+    
+    CREATE NONCLUSTERED INDEX IX_ReorderPoints_ProductId_IsActive 
+        ON ReorderPoints(ProductId, IsActive);
+    
+    PRINT 'Table ReorderPoints created.';
+END
+GO
+
+-- ============================================
+-- 8. Auto Orders Table
+-- ============================================
+IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'AutoOrders')
+BEGIN
+    CREATE TABLE AutoOrders (
+        Id INT IDENTITY(1,1) PRIMARY KEY,
+        ProductId INT NOT NULL,
+        ReorderPointId INT NULL,
+        SupplyId INT NULL,
+        StockAtTrigger INT NOT NULL,
+        ThresholdAtTrigger INT NOT NULL,
+        OrderQuantity INT NOT NULL,
+        Status NVARCHAR(50) NOT NULL DEFAULT 'Pending',
+        ErrorMessage NVARCHAR(500) NULL,
+        CreatedAt DATETIME2 NOT NULL DEFAULT GETUTCDATE(),
+        
+        CONSTRAINT FK_AutoOrders_Products FOREIGN KEY (ProductId) 
+            REFERENCES Products(Id) ON DELETE NO ACTION,
+        CONSTRAINT FK_AutoOrders_ReorderPoints FOREIGN KEY (ReorderPointId) 
+            REFERENCES ReorderPoints(Id) ON DELETE SET NULL,
+        CONSTRAINT FK_AutoOrders_Supplies FOREIGN KEY (SupplyId) 
+            REFERENCES Supplies(Id) ON DELETE SET NULL,
+        CONSTRAINT CK_AutoOrders_Status 
+            CHECK (Status IN ('Pending', 'Created', 'Failed', 'Cancelled'))
+    );
+    
+    CREATE NONCLUSTERED INDEX IX_AutoOrders_CreatedAt 
+        ON AutoOrders(CreatedAt);
+    
+    CREATE NONCLUSTERED INDEX IX_AutoOrders_ProductId 
+        ON AutoOrders(ProductId);
+    
+    CREATE NONCLUSTERED INDEX IX_AutoOrders_ReorderPointId 
+        ON AutoOrders(ReorderPointId) 
+        WHERE ReorderPointId IS NOT NULL;
+    
+    CREATE NONCLUSTERED INDEX IX_AutoOrders_SupplyId 
+        ON AutoOrders(SupplyId) 
+        WHERE SupplyId IS NOT NULL;
+    
+    PRINT 'Table AutoOrders created.';
+END
+GO
+
+-- ============================================
+-- 9. View: Current Stock by Product and Cell
 -- ============================================
 IF EXISTS (SELECT * FROM sys.views WHERE name = 'vw_CurrentStock')
     DROP VIEW vw_CurrentStock;
@@ -240,7 +313,7 @@ PRINT 'View vw_CurrentStock created.';
 GO
 
 -- ============================================
--- 8. View: Total Stock by Product (All Cells)
+-- 10. View: Total Stock by Product (All Cells)
 -- ============================================
 IF EXISTS (SELECT * FROM sys.views WHERE name = 'vw_TotalStock')
     DROP VIEW vw_TotalStock;
@@ -272,7 +345,7 @@ PRINT 'View vw_TotalStock created.';
 GO
 
 -- ============================================
--- 9. Stored Procedure: Get Critical Stock
+-- 11. Stored Procedure: Get Critical Stock
 -- ============================================
 IF EXISTS (SELECT * FROM sys.procedures WHERE name = 'usp_GetCriticalStock')
     DROP PROCEDURE usp_GetCriticalStock;
@@ -305,7 +378,7 @@ PRINT 'Stored Procedure usp_GetCriticalStock created.';
 GO
 
 -- ============================================
--- 10. Stored Procedure: Get Movements History
+-- 12. Stored Procedure: Get Movements History
 -- ============================================
 IF EXISTS (SELECT * FROM sys.procedures WHERE name = 'usp_GetMovementsHistory')
     DROP PROCEDURE usp_GetMovementsHistory;
@@ -354,6 +427,48 @@ PRINT 'Stored Procedure usp_GetMovementsHistory created.';
 GO
 
 -- ============================================
+-- 13. Stored Procedure: Get Auto Order History
+-- ============================================
+IF EXISTS (SELECT * FROM sys.procedures WHERE name = 'usp_GetAutoOrderHistory')
+    DROP PROCEDURE usp_GetAutoOrderHistory;
+GO
+
+CREATE PROCEDURE usp_GetAutoOrderHistory
+    @ProductId INT = NULL,
+    @MaxRecords INT = 100
+AS
+BEGIN
+    SET NOCOUNT ON;
+    
+    SELECT TOP (@MaxRecords)
+        ao.Id,
+        ao.ProductId,
+        p.Article,
+        p.Name AS ProductName,
+        ao.ReorderPointId,
+        ao.SupplyId,
+        s.SupplyNumber,
+        ao.StockAtTrigger,
+        ao.ThresholdAtTrigger,
+        ao.OrderQuantity,
+        ao.Status,
+        ao.ErrorMessage,
+        ao.CreatedAt
+    FROM 
+        AutoOrders ao
+        INNER JOIN Products p ON ao.ProductId = p.Id
+        LEFT JOIN Supplies s ON ao.SupplyId = s.Id
+    WHERE 
+        (@ProductId IS NULL OR ao.ProductId = @ProductId)
+    ORDER BY 
+        ao.CreatedAt DESC;
+END
+GO
+
+PRINT 'Stored Procedure usp_GetAutoOrderHistory created.';
+GO
+
+-- ============================================
 -- Summary Output
 -- ============================================
 PRINT '============================================';
@@ -365,11 +480,14 @@ PRINT '  - WarehouseCells';
 PRINT '  - Supplies';
 PRINT '  - Sales';
 PRINT '  - ProductMovements';
+PRINT '  - ReorderPoints';
+PRINT '  - AutoOrders';
 PRINT 'Views created:';
 PRINT '  - vw_CurrentStock';
 PRINT '  - vw_TotalStock';
 PRINT 'Stored Procedures created:';
 PRINT '  - usp_GetCriticalStock';
 PRINT '  - usp_GetMovementsHistory';
+PRINT '  - usp_GetAutoOrderHistory';
 PRINT '============================================';
 GO
